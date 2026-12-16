@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">PocketKit</string>
+    <string name="nav_calculator">Calc</string>
+    <string name="nav_converter">Convert</string>
+    <string name="nav_timer">Timer</string>
+    <string name="nav_counter">Counter</string>
+    <string name="toggle_theme_cd">Toggle dark mode</string>
+    <string name="calc_title">Calculator</string>
+    <string name="calc_history_empty">No recent calculations yet</string>
+    <string name="calc_clear_history">Clear history</string>
+    <string name="calc_error">Error</string>
+    <string name="converter_title">Unit Converter</string>
+    <string name="converter_swap_cd">Swap units</string>
+    <string name="converter_clear">Clear</string>
+    <string name="converter_from">From</string>
+    <string name="converter_to">To</string>
+    <string name="timer_title">Clock &amp; Timer</string>
+    <string name="timer_mode_stopwatch">Stopwatch</string>
+    <string name="timer_mode_countdown">Countdown</string>
+    <string name="timer_start">Start</string>
+    <string name="timer_pause">Pause</string>
+    <string name="timer_resume">Resume</string>
+    <string name="timer_reset">Reset</string>
+    <string name="timer_lap">Lap</string>
+    <string name="timer_laps_empty">Tap Lap while running to record splits</string>
+    <string name="timer_finished">Time is up!</string>
+    <string name="counter_title">Tally Counter</string>
+    <string name="counter_add">New Counter</string>
+    <string name="counter_reset_cd">Reset counter</string>
+    <string name="counter_delete_cd">Delete counter</string>
+    <string name="counter_increment_cd">Increase count</string>
+    <string name="counter_decrement_cd">Decrease count</string>
+    <string name="counter_name_hint">Counter label</string>
+    <string name="counter_dialog_title">Add Tally Counter</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="dialog_create">Create</string>
+</resources>

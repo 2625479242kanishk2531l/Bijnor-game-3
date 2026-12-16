@@ -1,0 +1,6 @@
+{
+  "name": "PocketKit",
+  "description": "A clean everyday Android utility toolkit featuring a calculator, unit converter, stopwatch & timer, and tally counter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
